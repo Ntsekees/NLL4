@@ -394,7 +394,7 @@
     "discriminator": "",
     "supertype": "PRO",
     "features": "",
-    "eng_definition": "➊ is us (the speaker and the addressee(s)).",
+    "eng_definition": "[NOM] is us (the speaker and the addressee(s)).",
     "tags": "deixis discourse_participants",
     "sememe": "teleyo",
     "etymology": "[#] ⟨m-, t-⟩"
@@ -404,7 +404,7 @@
     "discriminator": "",
     "supertype": "PRO",
     "features": "",
-    "eng_definition": "➊ is or are the ones performing this very speech act, the speaker(s) of this utterance.",
+    "eng_definition": "[NOM] is or are the ones performing this very speech act, the speaker(s) of this utterance.",
     "tags": "deixis discourse_participants",
     "sememe": "lukayu",
     "etymology": "[eng, spa] "
@@ -414,7 +414,7 @@
     "discriminator": "",
     "supertype": "PRO",
     "features": "",
-    "eng_definition": "➊ is or are you, the intended addressee(s) of this speech act, of this utterance.",
+    "eng_definition": "[NOM] is or are you, the intended addressee(s) of this speech act, of this utterance.",
     "tags": "deixis discourse_participants",
     "sememe": "yilawu",
     "etymology": "[hin, spa] "
