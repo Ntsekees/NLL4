@@ -57,7 +57,7 @@
     "eng_definition": "Verb role.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-ak",
@@ -67,7 +67,7 @@
     "eng_definition": "Dative noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-al",
@@ -77,7 +77,7 @@
     "eng_definition": "Conominative noun case; this case is only governed by serialized verbs whose subject/nominative case has been shadowed by a proposition-subordinating serial head.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-an",
@@ -87,7 +87,7 @@
     "eng_definition": "Injective suffix, argumental genitive suffix: this suffix stacks over another role suffix, and it anchors the marked word to the immediately preceding predicate, no matter which function it may perform in the sentence. The ⟪-n⟫ form is used after a vowel, and the ⟪-an⟫ form is used after a consonant.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-aw",
@@ -97,7 +97,7 @@
     "eng_definition": "Vocative noun case: specifies the addressee of the following speech acts (until the next vocative), and binds the 2nd person pronoun to that addressee.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-ay",
@@ -107,7 +107,7 @@
     "eng_definition": "Interjective role: converts a predicate into a sentence-word meaning “I now [predicate]”.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-e",
@@ -117,7 +117,7 @@
     "eng_definition": "Clausal serialization role.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-en",
@@ -127,7 +127,7 @@
     "eng_definition": "Injective serialization role.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-ew",
@@ -137,7 +137,7 @@
     "eng_definition": "Degree noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-eş",
@@ -147,7 +147,7 @@
     "eng_definition": "Echo-resumptive role: marks an echo word used in the echo-resumptive construction, using the echoed word as a marker indicating which syntactic level is being returned to.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-i",
@@ -157,7 +157,7 @@
     "eng_definition": "Nominative noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-il",
@@ -167,7 +167,7 @@
     "eng_definition": "Coordinationizer role: convers a predicate of valency ≥2 to a coordinator, selecting the predicate’s NOM and ACC slots for specifying the bivalent relation between the coordinated items.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-iw",
@@ -177,7 +177,7 @@
     "eng_definition": "Bivalent quantifierizer: convers a predicate of valency ≥2 to a bivalent quantifier, selecting the predicate’s NOM and ACC slots for specifying the bivalent relation between the quantified property and the quantification domain.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-n",
@@ -187,7 +187,7 @@
     "eng_definition": "Injective suffix, argumental genitive suffix: this suffix stacks over another role suffix, and it anchors the marked word to the immediately preceding predicate, no matter which function it may perform in the sentence. The ⟪-n⟫ form is used after a vowel, and the ⟪-an⟫ form is used after a consonant.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-o",
@@ -197,7 +197,7 @@
     "eng_definition": "Eventive noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-oy",
@@ -207,7 +207,7 @@
     "eng_definition": "Propositional noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-u",
@@ -217,7 +217,7 @@
     "eng_definition": "Accusative noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-uk",
@@ -227,7 +227,7 @@
     "eng_definition": "Codative noun case. This case is only governed by quaternary predicates.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-ek",
@@ -237,7 +237,7 @@
     "eng_definition": "Extensional noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "-ea",
@@ -247,7 +247,7 @@
     "eng_definition": "Locative/Situative noun case.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "ten-",
@@ -387,7 +387,7 @@
     "eng_definition": "Dative case lambda pronoun.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] ⟨-ak⟩"
+    "etymology": "[NLL4] ⟨-ak⟩"
   },
   {
     "lemma": "mit-",
@@ -427,7 +427,7 @@
     "eng_definition": "Accusative case lambda pronoun.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] ⟨-u, apa⟩"
+    "etymology": "[NLL4] ⟨-u, apa⟩"
   },
   {
     "lemma": "p-",
@@ -537,7 +537,7 @@
     "eng_definition": "Head-initial assertive speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "ay",
@@ -547,7 +547,7 @@
     "eng_definition": "Head-initial performative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "e",
@@ -557,7 +557,7 @@
     "eng_definition": "Head-initial requestive speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "i",
@@ -567,7 +567,7 @@
     "eng_definition": "Head-initial polar interrogative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "iw",
@@ -577,7 +577,7 @@
     "eng_definition": "Head-initial verificative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "u",
@@ -587,7 +587,7 @@
     "eng_definition": "Head-initial content interrogative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "way",
@@ -597,7 +597,7 @@
     "eng_definition": "Left parenthetical delimiter.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "we",
@@ -607,7 +607,7 @@
     "eng_definition": "Background/presupposition marker. Presupposes the existence of the nominal it heads.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "wi",
@@ -617,7 +617,7 @@
     "eng_definition": "Head-final polar interrogative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "wiw",
@@ -627,7 +627,7 @@
     "eng_definition": "Head-final verificative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "ya",
@@ -637,7 +637,7 @@
     "eng_definition": "Head-final assertive speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "yaw",
@@ -647,7 +647,7 @@
     "eng_definition": "Right parenthetical delimiter.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "yay",
@@ -657,7 +657,7 @@
     "eng_definition": "Head-final requestive speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "ye",
@@ -667,7 +667,7 @@
     "eng_definition": "Head-final performative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "yu",
@@ -677,7 +677,7 @@
     "eng_definition": "Head-final content interrogative speech act.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "ak",
@@ -687,7 +687,7 @@
     "eng_definition": "Dative noun case selector.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[∅] "
   },
   {
     "lemma": "el",
@@ -697,7 +697,7 @@
     "eng_definition": "Degree noun case selector.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[NLL4] "
   },
   {
     "lemma": "ol",
@@ -707,7 +707,7 @@
     "eng_definition": "Eventive noun case selector.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[NLL4] "
   },
   {
     "lemma": "ul",
@@ -717,7 +717,7 @@
     "eng_definition": "Accusative noun case selector.",
     "tags": "",
     "sememe": "",
-    "etymology": "[] "
+    "etymology": "[NLL4] "
   },
   {
     "lemma": "b-",
@@ -1160,6 +1160,16 @@
     "etymology": "[eng, pcm; ~ spa, pol, arb…] cat"
   },
   {
+    "lemma": "kanguw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a kangaroo.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "zuziva",
+    "etymology": "[eng; ~fra] "
+  },
+  {
     "lemma": "kaw-",
     "discriminator": "",
     "supertype": "V",
@@ -1514,7 +1524,7 @@
     "discriminator": "",
     "supertype": "V",
     "features": "",
-    "eng_definition": "[NOM] comprehends, understands that [ACC]is the case, understanding why it is so, and successfully interconnecting this information with their prior knowledge in a consistent way.",
+    "eng_definition": "[NOM] comprehends, understands that [ACC] is the case, understanding why it is so, and successfully interconnecting this information with their prior knowledge in a consistent way.",
     "tags": "",
     "sememe": "jeyuke",
     "etymology": "[jpn] 理解 / rikai"
@@ -2000,6 +2010,26 @@
     "etymology": "[vie; ~ind] đang, ~sedang"
   },
   {
+    "lemma": "lew-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has been, has happened, the aftermath or result of which is currently happening.",
+    "tags": "aspect",
+    "sememe": "towili",
+    "etymology": "[tha] แล้ว / lɛ́ɛo"
+  },
+  {
+    "lemma": "gon-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is going to happen, the current situation will unfold into it happening of no external force prevents it.",
+    "tags": "aspect",
+    "sememe": "kuyoni",
+    "etymology": "[eng] gonna"
+  },
+  {
     "lemma": "guw-",
     "discriminator": "",
     "supertype": "V",
@@ -2208,16 +2238,6 @@
     "tags": "",
     "sememe": "qoqoza",
     "etymology": "[ind] "
-  },
-  {
-    "lemma": "lew-",
-    "discriminator": "",
-    "supertype": "V",
-    "features": "",
-    "eng_definition": "[NOM] has been, has happened, the aftermath or result of which is currently happening.",
-    "tags": "aspect",
-    "sememe": "towili",
-    "etymology": "[tha] แล้ว / lɛ́ɛo"
   },
   {
     "lemma": "mat-",
