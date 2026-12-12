@@ -1,0 +1,2362 @@
+[
+  {
+    "lemma": "k-",
+    "discriminator": "",
+    "supertype": "C",
+    "features": "",
+    "eng_definition": "Initiates a declarative content clause.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[hin, spa, fra, por] "
+  },
+  {
+    "lemma": "l-",
+    "discriminator": "",
+    "supertype": "C",
+    "features": "",
+    "eng_definition": "Initiates a restrictive relative clause, binding the resumptive pronoun ⟪p-⟫ to the relative clause’s antecedent.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[arz] (i)lli"
+  },
+  {
+    "lemma": "r-",
+    "discriminator": "",
+    "supertype": "C",
+    "features": "",
+    "eng_definition": "Initiates a monovalent infinitive/interrogative clause.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[spa, fra, por] "
+  },
+  {
+    "lemma": "wed-",
+    "discriminator": "",
+    "supertype": "C",
+    "features": "",
+    "eng_definition": "➊ is whether ➋ is true or not; ➊ is the true proposition among [➋ is true] and [➋ is false].",
+    "tags": "",
+    "sememe": "bagayu",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "wa",
+    "discriminator": "",
+    "supertype": "COO",
+    "features": "",
+    "eng_definition": "➊ are the things that are either among ➋ or among ➌.",
+    "tags": "logic plural_logic",
+    "sememe": "dahira",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "-a",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Verb role.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-ak",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Dative noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-al",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Conominative noun case; this case is only governed by serialized verbs whose subject/nominative case has been shadowed by a proposition-subordinating serial head.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-an",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Injective suffix, argumental genitive suffix: this suffix stacks over another role suffix, and it anchors the marked word to the immediately preceding predicate, no matter which function it may perform in the sentence. The ⟪-n⟫ form is used after a vowel, and the ⟪-an⟫ form is used after a consonant.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-aw",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Vocative noun case: specifies the addressee of the following speech acts (until the next vocative), and binds the 2nd person pronoun to that addressee.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-ay",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Interjective role: converts a predicate into a sentence-word meaning “I now [predicate]”.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-e",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Clausal serialization role.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-en",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Injective serialization role.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-ew",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Degree noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-eş",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Echo-resumptive role: marks an echo word used in the echo-resumptive construction, using the echoed word as a marker indicating which syntactic level is being returned to.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-i",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Nominative noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-il",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Coordinationizer role: convers a predicate of valency ≥2 to a coordinator, selecting the predicate’s NOM and ACC slots for specifying the bivalent relation between the coordinated items.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-iw",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Bivalent quantifierizer: convers a predicate of valency ≥2 to a bivalent quantifier, selecting the predicate’s NOM and ACC slots for specifying the bivalent relation between the quantified property and the quantification domain.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-n",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Injective suffix, argumental genitive suffix: this suffix stacks over another role suffix, and it anchors the marked word to the immediately preceding predicate, no matter which function it may perform in the sentence. The ⟪-n⟫ form is used after a vowel, and the ⟪-an⟫ form is used after a consonant.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-o",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Eventive noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-oy",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Propositional noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-u",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Accusative noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-uk",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Codative noun case. This case is only governed by quaternary predicates.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-ek",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Extensional noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "-ea",
+    "discriminator": "",
+    "supertype": "inflection",
+    "features": "",
+    "eng_definition": "Locative/Situative noun case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ten-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number ten.",
+    "tags": "mathematics number 10",
+    "sememe": "piname",
+    "etymology": "[eng, pcm] "
+  },
+  {
+    "lemma": "miy-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number one hundred.",
+    "tags": "mathematics numbers 100",
+    "sememe": "ramemi",
+    "etymology": "[swa;  ~arb] "
+  },
+  {
+    "lemma": "mil-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number one thousand.",
+    "tags": "mathematics numbers 1000",
+    "sememe": "namepa",
+    "etymology": "[por] mil"
+  },
+  {
+    "lemma": "sifr-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number zero.",
+    "tags": "mathematics number 0",
+    "sememe": "deneyu",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "wan-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number one.",
+    "tags": "mathematics number 1",
+    "sememe": "gosiwi",
+    "etymology": "[eng; ~pcm] "
+  },
+  {
+    "lemma": "dow-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number two.",
+    "tags": "mathematics number 2",
+    "sememe": "jicili",
+    "etymology": "[hin; ~spa, ~por] "
+  },
+  {
+    "lemma": "san-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number three.",
+    "tags": "mathematics number 3",
+    "sememe": "royomi",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "kwatr-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number four.",
+    "tags": "mathematics number 4",
+    "sememe": "punuza",
+    "etymology": "[spa] "
+  },
+  {
+    "lemma": "hams-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number five.",
+    "tags": "mathematics number 5",
+    "sememe": "zohoki",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "čey-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number six.",
+    "tags": "mathematics number 6",
+    "sememe": "kumozi",
+    "etymology": "[urd] "
+  },
+  {
+    "lemma": "šat-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number seven.",
+    "tags": "mathematics number 7",
+    "sememe": "kizinu",
+    "etymology": "[ben] "
+  },
+  {
+    "lemma": "wit-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number eight.",
+    "tags": "mathematics number 8",
+    "sememe": "qafaho",
+    "etymology": "[fra] "
+  },
+  {
+    "lemma": "lan-",
+    "discriminator": "",
+    "supertype": "NUM",
+    "features": "",
+    "eng_definition": "[NOM] is the number nine.",
+    "tags": "mathematics number 9",
+    "sememe": "yogemi",
+    "etymology": "[ind] "
+  },
+  {
+    "lemma": "ak-",
+    "discriminator": "",
+    "supertype": "PRO",
+    "features": "",
+    "eng_definition": "Dative case lambda pronoun.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] ⟨-ak⟩"
+  },
+  {
+    "lemma": "mit-",
+    "discriminator": "",
+    "supertype": "PRO",
+    "features": "",
+    "eng_definition": "➊ is us (the speaker and the addressee(s)).",
+    "tags": "deixis discourse_participants",
+    "sememe": "teleyo",
+    "etymology": "[#] ⟨m-, t-⟩"
+  },
+  {
+    "lemma": "m-",
+    "discriminator": "",
+    "supertype": "PRO",
+    "features": "",
+    "eng_definition": "➊ is or are the ones performing this very speech act, the speaker(s) of this utterance.",
+    "tags": "deixis discourse_participants",
+    "sememe": "lukayu",
+    "etymology": "[eng, spa] "
+  },
+  {
+    "lemma": "t-",
+    "discriminator": "",
+    "supertype": "PRO",
+    "features": "",
+    "eng_definition": "➊ is or are you, the intended addressee(s) of this speech act, of this utterance.",
+    "tags": "deixis discourse_participants",
+    "sememe": "yilawu",
+    "etymology": "[hin, spa] "
+  },
+  {
+    "lemma": "up-",
+    "discriminator": "",
+    "supertype": "PRO",
+    "features": "",
+    "eng_definition": "Accusative case lambda pronoun.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] ⟨-u, apa⟩"
+  },
+  {
+    "lemma": "p-",
+    "discriminator": "",
+    "supertype": "pro",
+    "features": "",
+    "eng_definition": "Nominative case lambda pronoun, resumptive pronoun.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[~ ind, jav] "
+  },
+  {
+    "lemma": "nis-",
+    "discriminator": "",
+    "supertype": "pro",
+    "features": "",
+    "eng_definition": "Reflexive pronoun.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[ben] নিজে / nize"
+  },
+  {
+    "lemma": "g-",
+    "discriminator": "",
+    "supertype": "functor",
+    "features": "",
+    "eng_definition": "Anaphoric named variable marker.",
+    "tags": "basic",
+    "sememe": "",
+    "etymology": "[kor] 그 / geu"
+  },
+  {
+    "lemma": "garagar-",
+    "discriminator": "",
+    "supertype": "functor",
+    "features": "",
+    "eng_definition": "Left quote delimiter.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "gar-",
+    "discriminator": "",
+    "supertype": "functor",
+    "features": "",
+    "eng_definition": "Left quote delimiter.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[NLL4] rag-"
+  },
+  {
+    "lemma": "ragarag-",
+    "discriminator": "",
+    "supertype": "functor",
+    "features": "",
+    "eng_definition": "Right quote delimiter.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "rag-",
+    "discriminator": "",
+    "supertype": "functor",
+    "features": "",
+    "eng_definition": "Right quote delimiter.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[kor] (이)라고 / (i)rago"
+  },
+  {
+    "lemma": "c-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "the number of different things among [NOM] is [ACC].",
+    "tags": "cardinality",
+    "sememe": "gawecu",
+    "etymology": "[jpn] つ"
+  },
+  {
+    "lemma": "day-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a sequence or list containing at index, position, offset [DAT] (starting counting at 1) element [ACC] (if the offset is negative, the counting begins from the end of the sequence).",
+    "tags": "ordinality",
+    "sememe": "yoyafi",
+    "etymology": "[jpn, yue] 第"
+  },
+  {
+    "lemma": "s-",
+    "discriminator": "",
+    "supertype": "functor",
+    "features": "",
+    "eng_definition": "Introduces a sound-based proper name, referring to a named entity: “the one(s) named after vocal expression [quoted name]”.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[tgl] "
+  },
+  {
+    "lemma": "a",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-initial assertive speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ay",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-initial performative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "e",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-initial requestive speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "i",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-initial polar interrogative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "iw",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-initial verificative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "u",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-initial content interrogative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "way",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Left parenthetical delimiter.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "we",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Background/presupposition marker. Presupposes the existence of the nominal it heads.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "wi",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-final polar interrogative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "wiw",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-final verificative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ya",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-final assertive speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "yaw",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Right parenthetical delimiter.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "yay",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-final requestive speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ye",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-final performative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "yu",
+    "discriminator": "",
+    "supertype": "SA",
+    "features": "",
+    "eng_definition": "Head-final content interrogative speech act.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ak",
+    "discriminator": "",
+    "supertype": "SEL",
+    "features": "",
+    "eng_definition": "Dative noun case selector.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "el",
+    "discriminator": "",
+    "supertype": "SEL",
+    "features": "",
+    "eng_definition": "Degree noun case selector.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ol",
+    "discriminator": "",
+    "supertype": "SEL",
+    "features": "",
+    "eng_definition": "Eventive noun case selector.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "ul",
+    "discriminator": "",
+    "supertype": "SEL",
+    "features": "",
+    "eng_definition": "Accusative noun case selector.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[] "
+  },
+  {
+    "lemma": "b-",
+    "discriminator": "",
+    "supertype": "DEG",
+    "features": "",
+    "eng_definition": "[NOM], relatively to the median among [DAT] (including [NOM]), is in relation [ACC] with a great number (greater than the median in the population of reference).",
+    "tags": "amount statistical_evaluation with_measure_relation median_based adjectival_amount",
+    "sememe": "vukewi",
+    "etymology": "[hin] बहुत / bahut"
+  },
+  {
+    "lemma": "sam-",
+    "discriminator": "",
+    "supertype": "DEG",
+    "features": "",
+    "eng_definition": "[NOM], relatively to the median among [DAT] (including [NOM]), is in relation [ACC] with the maximal number found in that population of comparison.",
+    "tags": "amount statistical_evaluation with_measure_relation median_based adjectival_amount",
+    "sememe": "negowi",
+    "etymology": "[rus] самый"
+  },
+  {
+    "lemma": "pit-",
+    "discriminator": "",
+    "supertype": "DEG",
+    "features": "",
+    "eng_definition": "[NOM] surpasses [DAT] by amount [COD] in what amount they are in relation [ACC] with.",
+    "tags": "",
+    "sememe": "siwogi",
+    "etymology": "[swa] "
+  },
+  {
+    "lemma": "č-",
+    "discriminator": "",
+    "supertype": "DEG",
+    "features": "",
+    "eng_definition": "[NOM], relatively to the median among [DAT] (including [NOM]), is in relation [ACC] with a small number (smaller  than the median in the population of reference).",
+    "tags": "amount statistical_evaluation with_measure_relation median_based adjectival_amount",
+    "sememe": "sefuru",
+    "etymology": "[rus, jpn…] ⟪чу́точку⟫, ⟪ちょっと》…"
+  },
+  {
+    "lemma": "bab-",
+    "discriminator": "",
+    "supertype": "DEG",
+    "features": "",
+    "eng_definition": "[NOM], relatively to the median among [DAT] (including [NOM]), is in relation [ACC] with a very great number (in the top quarter of the population of comparison)",
+    "tags": "amount statistical_evaluation with_measure_relation median_based adjectival_amount",
+    "sememe": "kakufu",
+    "etymology": "[NLL4] b-"
+  },
+  {
+    "lemma": "čuč-",
+    "discriminator": "",
+    "supertype": "DEG",
+    "features": "",
+    "eng_definition": "[NOM], relatively to the median among [DAT] (including [NOM]), is in relation [ACC] with a very small number (in the bottom quarter of the population of comparison).",
+    "tags": "amount statistical_evaluation with_measure_relation median_based adjectival_amount",
+    "sememe": "copuqo",
+    "etymology": "[NLL4] č-"
+  },
+  {
+    "lemma": "nam-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] sleeps, is asleep.",
+    "tags": "",
+    "sememe": "sevudo",
+    "etymology": "[arb, arz; ~jpn] "
+  },
+  {
+    "lemma": "gay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] moves, translocates from [DAT] to [ACC].",
+    "tags": "",
+    "sememe": "jogavu",
+    "etymology": "[hin; ~eng] जाना"
+  },
+  {
+    "lemma": "and-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] walks.",
+    "tags": "action body_action",
+    "sememe": "qetufo",
+    "etymology": "[spa] andar"
+  },
+  {
+    "lemma": "stand-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] stands on [ACC].",
+    "tags": "posture",
+    "sememe": "tugivo",
+    "etymology": "[eng] stand"
+  },
+  {
+    "lemma": "sit-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is sitting on [ACC].",
+    "tags": "posture",
+    "sememe": "vazoco",
+    "etymology": "[eng, pcm] "
+  },
+  {
+    "lemma": "diy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "⚠",
+    "eng_definition": "[NOM] gives to [DAT] control of [ACC].",
+    "tags": "action",
+    "sememe": "jubaku",
+    "etymology": "[hin, cmn; ~ben] "
+  },
+  {
+    "lemma": "fal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] asserts to audience [DAT] utterance [ACC] .",
+    "tags": "action communication",
+    "sememe": "yewima",
+    "etymology": "[por] "
+  },
+  {
+    "lemma": "help-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] helps [DAT] to have property [ACC].",
+    "tags": "action",
+    "sememe": "juhebi",
+    "etymology": "[eng] help"
+  },
+  {
+    "lemma": "huš-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] breathes (in and out).",
+    "tags": "action body_action",
+    "sememe": "bosuzu",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "in-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] drinks [ACC].",
+    "tags": "action body_action",
+    "sememe": "cewide",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "j-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] agentively (but not necessarily intentionally) brings about event [ACC].",
+    "tags": "causality",
+    "sememe": "titira",
+    "etymology": "[~ yue] "
+  },
+  {
+    "lemma": "kal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] says to [DAT] utterance [ACC] (quote).",
+    "tags": "action communication",
+    "sememe": "daraki",
+    "etymology": "[arb] قَالَ / qāla"
+  },
+  {
+    "lemma": "kay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] eats [ACC].",
+    "tags": "action body_action",
+    "sememe": "qayiho",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "war-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] displays, noticeably satisfies property [DAT] with the hope that something satisfying property [ACC] perceives it.",
+    "tags": "action communication",
+    "sememe": "lesuja",
+    "etymology": "[arz] ورى / warra"
+  },
+  {
+    "lemma": "yus-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] uses, manipulates, exercises influence upon [DAT] in order to achieve the goal of making [ACC] be the case.",
+    "tags": "action",
+    "sememe": "hofago",
+    "etymology": "[eng; ~spa] "
+  },
+  {
+    "lemma": "čob-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] tries, attempts to make [ACC] be the case.",
+    "tags": "action",
+    "sememe": "jomeli",
+    "etymology": "[ind] coba"
+  },
+  {
+    "lemma": "wek-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] puts amount [DAT] of effort into doing property [ACC].",
+    "tags": "",
+    "sememe": "zupomu",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "šakirewar-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] thanks, manifests gratitude to [DAT] for making [ACC] be the case.",
+    "tags": "action communication",
+    "sememe": "buvahi",
+    "etymology": "[#] šakire + war-"
+  },
+  {
+    "lemma": "hay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] greets [ACC], expressing well-intentionedness and acknowledgement of presence. ⸨Used upon encounter but not upon parting.⸩.",
+    "tags": "action",
+    "sememe": "kenoyi",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "juy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is attentive to, pays attention to, focuses on [ACC].",
+    "tags": "cognition",
+    "sememe": "kiwoda",
+    "etymology": "[cmn]  注意 / zhùyì"
+  },
+  {
+    "lemma": "dekajuy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] looks at [ACC].",
+    "tags": "perception",
+    "sememe": "gebuze",
+    "etymology": "[#] dek- + juy-"
+  },
+  {
+    "lemma": "oyajuy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] listens to [ACC].",
+    "tags": "perception",
+    "sememe": "nenura",
+    "etymology": "[#] oya- + juy-"
+  },
+  {
+    "lemma": "kor-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] volitionally, intentionally has property [ACC].",
+    "tags": "action",
+    "sememe": "kiwazu",
+    "etymology": "[ben] করা / kora"
+  },
+  {
+    "lemma": "enugay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] enters, moves into [ACC].",
+    "tags": "motion",
+    "sememe": "negetu",
+    "etymology": "[#] enu + gay-"
+  },
+  {
+    "lemma": "enagay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] exits, comes out of [ACC].",
+    "tags": "motion",
+    "sememe": "toruba",
+    "etymology": "[#] enak + gay-"
+  },
+  {
+    "lemma": "kaws-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] physically causes [ACC].",
+    "tags": "",
+    "sememe": "semuba",
+    "etymology": "[spa, ind, por, ita; ~eng] "
+  },
+  {
+    "lemma": "alpak-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an alpaca.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "wesupi",
+    "etymology": "[eng, spa, que…] alpaca"
+  },
+  {
+    "lemma": "at-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a horse (Equus ferus caballus).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "qibawe",
+    "etymology": "[tur, kaz, aze… ~ mon] at"
+  },
+  {
+    "lemma": "ayam-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a chicken.",
+    "tags": "lifeform animal vertebrate bird",
+    "sememe": "hiwufo",
+    "etymology": "[ind] ayam"
+  },
+  {
+    "lemma": "bak-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is cattle (Bos taxonomic genus).",
+    "tags": "lifeform animal vertebrate mammal ungulate",
+    "sememe": "nuviri",
+    "etymology": "[spa] vaca [bäkä]"
+  },
+  {
+    "lemma": "fis-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a hyena (Hyaenidae taxonomic family).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "nulofa",
+    "etymology": "[swa] fisi"
+  },
+  {
+    "lemma": "gamal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a camel.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "goyaga",
+    "etymology": "[arz; ~arb] "
+  },
+  {
+    "lemma": "hans-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a goat (Capra taxonomic genus).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "zajaki",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "hewan-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an animal, a Metazoa.",
+    "tags": "lifeform animal arthropod",
+    "sememe": "ziwayu",
+    "etymology": "[ind] "
+  },
+  {
+    "lemma": "ikan-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a fish.",
+    "tags": "lifeform animal vertebrate fish",
+    "sememe": "buzote",
+    "etymology": "[ind] "
+  },
+  {
+    "lemma": "insekt-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an insect.",
+    "tags": "lifeform animal arthropod insect",
+    "sememe": "hodezu",
+    "etymology": "[spa, eng, fra] "
+  },
+  {
+    "lemma": "jak-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a donkey (Equus africanus asinus).",
+    "tags": "lifeform animal vertebrate mammal life_taxonomy",
+    "sememe": "podaqa",
+    "etymology": "[hau] "
+  },
+  {
+    "lemma": "kat-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a domestic cat (Felis catus).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "fufuki",
+    "etymology": "[eng, pcm; ~ spa, pol, arb…] cat"
+  },
+  {
+    "lemma": "kaw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a dog (Canis lupus familiaris).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "yobanu",
+    "etymology": "[por; ~cmn, ~yue] cão"
+  },
+  {
+    "lemma": "kuw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a guinea pig.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "cebugi",
+    "etymology": "[que] "
+  },
+  {
+    "lemma": "lam-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a llama.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "garahi",
+    "etymology": "[eng, spa, que…] llama"
+  },
+  {
+    "lemma": "mamal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a mammal.",
+    "tags": "lifeform animal vertebrate mammal life_taxonomy",
+    "sememe": "wohuti",
+    "etymology": "[eng, pcm] mammal"
+  },
+  {
+    "lemma": "šen-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a human, a human being.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "wayami",
+    "etymology": "[cmn] 人 / rén"
+  },
+  {
+    "lemma": "maripos-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a lepidopteran (butterfly or moth).",
+    "tags": "lifeform animal arthropod insect",
+    "sememe": "zalina",
+    "etymology": "[spa] mariposa"
+  },
+  {
+    "lemma": "medwed-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a bear.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "bajasu",
+    "etymology": "[rus] медве́дь"
+  },
+  {
+    "lemma": "paw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a turkey.",
+    "tags": "lifeform animal vertebrate bird",
+    "sememe": "jajumi",
+    "etymology": "[spa] "
+  },
+  {
+    "lemma": "pačong-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a reptile.",
+    "tags": "lifeform animal vertebrate",
+    "sememe": "terepu",
+    "etymology": "[cmn] 爬虫 / páchóng"
+  },
+  {
+    "lemma": "seb-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a zebu.",
+    "tags": "lifeform animal vertebrate mammal ungulate",
+    "sememe": "nilulu",
+    "etymology": "[hin] zebu"
+  },
+  {
+    "lemma": "serd-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a pig.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "bogiri",
+    "etymology": "[spa] cerdo"
+  },
+  {
+    "lemma": "simb-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a lion.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "rewocu",
+    "etymology": "[swa] "
+  },
+  {
+    "lemma": "sim-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a simian, a monkey or ape (Simiiformes infraorder).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "jasoko",
+    "etymology": "[por] simo"
+  },
+  {
+    "lemma": "temb-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an elephant.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "berape",
+    "etymology": "[swa] "
+  },
+  {
+    "lemma": "tuc-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a rabbit, an animal of the taxonomic family Leporidae.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "tagaze",
+    "etymology": "[cmn] tùzi"
+  },
+  {
+    "lemma": "fit-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a duck.",
+    "tags": "lifeform animal vertebrate bird",
+    "sememe": "pinefu",
+    "etymology": "[vie] vit"
+  },
+  {
+    "lemma": "šip-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a sheep.",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "tenifo",
+    "etymology": "[eng, pcm] sheep [ʃip]"
+  },
+  {
+    "lemma": "ab-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a bird (Aves taxonomic class).",
+    "tags": "lifeform animal vertebrate bird",
+    "sememe": "daliwe",
+    "etymology": "[spa] ave"
+  },
+  {
+    "lemma": "tet-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a testudine: turtle, tortoise or terrapin (Testudines taxonomic order).",
+    "tags": "lifeform animal vertebrate testudinata",
+    "sememe": "ruqume",
+    "etymology": "[eng] turle"
+  },
+  {
+    "lemma": "tetituc-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an armadillo (Cingulata taxonomic order).",
+    "tags": "lifeform animal vertebrate mammal",
+    "sememe": "difata",
+    "etymology": "[#] teti + tuc- ⸨calque of Nahuatl⸩"
+  },
+  {
+    "lemma": "ant-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an ant.",
+    "tags": "lifeform animal arthropod insect",
+    "sememe": "yawifa",
+    "etymology": "[eng, pcm] ant"
+  },
+  {
+    "lemma": "mes-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a table.",
+    "tags": "artifact furniture",
+    "sememe": "yohaye",
+    "etymology": "[spa; ~hin, ~tur] mesa"
+  },
+  {
+    "lemma": "ad-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a resource, tool, utensil or instrument for satisfying property [ACC].",
+    "tags": "",
+    "sememe": "notiqa",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "jiy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "⚠",
+    "eng_definition": "[NOM] is a machine.",
+    "tags": "artifact machine",
+    "sememe": "zabuqo",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "čis-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is something, anything, a thing.",
+    "tags": "logic",
+    "sememe": "gisiwu",
+    "etymology": "[hin, urd, pes] चीज़ / cīz"
+  },
+  {
+    "lemma": "manc-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has, or collectively have, abstract property or properties [ACC].",
+    "tags": "logic",
+    "sememe": "pohuti",
+    "etymology": "[cmn] 滿足 / mǎnzú"
+  },
+  {
+    "lemma": "f-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a concrete spatiotemporal entity, a chunk of spacetime, instantiating, reifying abstract proposition [ACC].",
+    "tags": "basic",
+    "sememe": "wogika",
+    "etymology": "[deu, swe] Fall"
+  },
+  {
+    "lemma": "hud-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a body part.",
+    "tags": "body_part",
+    "sememe": "rupiwa",
+    "etymology": "[arb]  عُضْو / ʕuḍw"
+  },
+  {
+    "lemma": "hed-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a head (body part).",
+    "tags": "body_part",
+    "sememe": "zejeti",
+    "etymology": "[eng, pcm] "
+  },
+  {
+    "lemma": "kan-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an ear (including outer and inner ear).",
+    "tags": "body_part",
+    "sememe": "qiceva",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "kow-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a mouth.",
+    "tags": "body_part",
+    "sememe": "wahulo",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "nar-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a nose.",
+    "tags": "body_part",
+    "sememe": "tuhoji",
+    "etymology": "[spa] "
+  },
+  {
+    "lemma": "hayn-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an eye.",
+    "tags": "body_part",
+    "sememe": "jovonu",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "sab-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has knowledge, epistemically justified by the reliable evidence of their having property [DAT] (experience of collecting reliable evidences), knowledge that [ACC] is true (presupposition: it is indeed true).",
+    "tags": "cognition doxastic presuppositional",
+    "sememe": "juwadu",
+    "etymology": "[spa] saber [säβeɾ]"
+  },
+  {
+    "lemma": "sikaw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] thinks thought [ACC].",
+    "tags": "cognition",
+    "sememe": "ralama",
+    "etymology": "[cmn] 思考 / sīkǎo"
+  },
+  {
+    "lemma": "rikay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] comprehends, understands that [ACC]is the case, understanding why it is so, and successfully interconnecting this information with their prior knowledge in a consistent way.",
+    "tags": "",
+    "sememe": "jeyuke",
+    "etymology": "[jpn] 理解 / rikai"
+  },
+  {
+    "lemma": "yard-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] believes, without solid evidence, that [ACC] is the case.",
+    "tags": "cognition doxastic",
+    "sememe": "yigiso",
+    "etymology": "[hau] yarda"
+  },
+  {
+    "lemma": "let-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] passively lets, allows [ACC] to be the case.",
+    "tags": "",
+    "sememe": "funeha",
+    "etymology": "[eng] let"
+  },
+  {
+    "lemma": "ay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] loves [ACC].",
+    "tags": "⚠ emotion",
+    "sememe": "motuwa",
+    "etymology": "[cmn, jpn] "
+  },
+  {
+    "lemma": "hop-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] hopes that [ACC] is the case; [NOM] would be happy to know that [ACC] is the case.",
+    "tags": "emotion",
+    "sememe": "fugidu",
+    "etymology": "[eng] hope"
+  },
+  {
+    "lemma": "suk-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] likes [ACC].",
+    "tags": "⚠ emotion",
+    "sememe": "payito",
+    "etymology": "[ind, jpn] "
+  },
+  {
+    "lemma": "yaw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] wishes, wants, desires that [ACC] be be the case; if the former has an occasion to attempt to make the latter become true, they would seizes the occasion.",
+    "tags": "emotion",
+    "sememe": "letera",
+    "etymology": "[cmn] yào"
+  },
+  {
+    "lemma": "šakir-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is thankful, grateful to [DAT] for making [ACC] be the case.",
+    "tags": "emotion",
+    "sememe": "heyimu",
+    "etymology": "[arb] شاكِر / šakir"
+  },
+  {
+    "lemma": "meder-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] finds [ACC] to be beautiful (not necessarily visually).",
+    "tags": "emotion",
+    "sememe": "zeyawu",
+    "etymology": "[jpn] "
+  },
+  {
+    "lemma": "meras-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] feels, experiences emotion [ACC].",
+    "tags": "emotion",
+    "sememe": "hojiso",
+    "etymology": "[ind] mêrasa"
+  },
+  {
+    "lemma": "alm-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an apple.",
+    "tags": "lifeform plant fruit",
+    "sememe": "nahala",
+    "etymology": "[kaz; ~tur] "
+  },
+  {
+    "lemma": "karot-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a carrot plant.",
+    "tags": "lifeform plant",
+    "sememe": "vopuha",
+    "etymology": "[eng, fra, deu, swa, tgl, amh, pcm, rom…] "
+  },
+  {
+    "lemma": "kel-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a banana.",
+    "tags": "lifeform plant fruit",
+    "sememe": "niyiri",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "laraš-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is an orange (fruit).",
+    "tags": "lifeform plant fruit",
+    "sememe": "ceyawa",
+    "etymology": "[por] "
+  },
+  {
+    "lemma": "mayt-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is milk.",
+    "tags": "substance secretion",
+    "sememe": "lumica",
+    "etymology": "[fin] "
+  },
+  {
+    "lemma": "bakamayt-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is cow milk.",
+    "tags": "substance secretion",
+    "sememe": "mulopa",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "med-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is honey.",
+    "tags": "substance",
+    "sememe": "wilawi",
+    "etymology": "[slo, hbs, PIE; ⁓hin, ind] "
+  },
+  {
+    "lemma": "rot-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a bread.",
+    "tags": "food prepared_food",
+    "sememe": "mawofe",
+    "etymology": "[hin, ind] "
+  },
+  {
+    "lemma": "tomat-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a tomato (fruit).",
+    "tags": "lifeform plant fruit",
+    "sememe": "seruwi",
+    "etymology": "[spa, eng, fra, ind; ~ hin, arb…] "
+  },
+  {
+    "lemma": "šiw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is food for [ACC]; [NOM] is edible, nutritious to [ACC].",
+    "tags": "",
+    "sememe": "cucogo",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "čay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is tea (beverage).",
+    "tags": "⚠",
+    "sememe": "tebika",
+    "etymology": "[hin…] "
+  },
+  {
+    "lemma": "kof-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is coffee.",
+    "tags": "cultural beverage",
+    "sememe": "dopema",
+    "etymology": "[eng, hin] coffee"
+  },
+  {
+    "lemma": "aw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] or [ACC] is the case, or both are the case.",
+    "tags": "logic conjunction",
+    "sememe": "zarowi",
+    "etymology": "[swa, arb] au"
+  },
+  {
+    "lemma": "čuw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is true, is the case.",
+    "tags": "logic",
+    "sememe": "tunabe",
+    "etymology": "[eng] true"
+  },
+  {
+    "lemma": "fals-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is false, isn't the case.",
+    "tags": "logic",
+    "sememe": "maruhe",
+    "etymology": "[eng, spa, ita; ~deu, ~swe…] "
+  },
+  {
+    "lemma": "cuy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is the case if [ACC] is the case.",
+    "tags": "logic modal duplicate",
+    "sememe": "qetepu",
+    "etymology": "[cmn] 足以"
+  },
+  {
+    "lemma": "ans-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "Proposition [NOM] is an answer to what satisfies property [ACC].",
+    "tags": "logic",
+    "sememe": "hawoha",
+    "etymology": "[eng] answer"
+  },
+  {
+    "lemma": "haw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is air.",
+    "tags": "substance",
+    "sememe": "zawefe",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "job-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] rains.",
+    "tags": "weather",
+    "sememe": "nirunu",
+    "etymology": "[spa] llover [ɟ͡ʝoβeɾ]"
+  },
+  {
+    "lemma": "nur-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is light (visible electromagnetic radiation).",
+    "tags": "",
+    "sememe": "kayayu",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "fay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is fire (possibly invisible).",
+    "tags": "natural_phenomenon",
+    "sememe": "jaqare",
+    "etymology": "[eng] fire"
+  },
+  {
+    "lemma": "wind-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is wind, moving air.",
+    "tags": "weather",
+    "sememe": "howahu",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "dek-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has visual perception of [ACC] (physical entity, source of stimulus).",
+    "tags": "perception",
+    "sememe": "feyafe",
+    "etymology": "[hin, ben] "
+  },
+  {
+    "lemma": "har-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is of trichromatic lime green color.",
+    "tags": "has_color trichromatic pseudo-absolute",
+    "sememe": "ralija",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "harikwal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is the trichromatic color green.",
+    "tags": "perception color",
+    "sememe": "fevuna",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "heys-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is of trichromatic black color.",
+    "tags": "has_color trichromatic pseudo-absolute",
+    "sememe": "nosune",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "heysikwal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is the trichromatic color black.",
+    "tags": "perception color",
+    "sememe": "jopeyi",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "kwal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a quale.",
+    "tags": "perception",
+    "sememe": "wiliku",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "lal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a red color.",
+    "tags": "perception color",
+    "sememe": "qehico",
+    "etymology": "[hin, urd, ben] "
+  },
+  {
+    "lemma": "lalikwal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is of trichromatic red color.",
+    "tags": "has_color trichromatic pseudo-absolute",
+    "sememe": "kukewo",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "wayt-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is of trichromatic white color.",
+    "tags": "has_color trichromatic pseudo-absolute",
+    "sememe": "qokaza",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "waytikwal-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is the trichromatic color white.",
+    "tags": "perception color",
+    "sememe": "wofeda",
+    "etymology": "[#] "
+  },
+  {
+    "lemma": "oy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] hears sound [ACC] (auditory quale).",
+    "tags": "perception",
+    "sememe": "viqusi",
+    "etymology": "[spa] "
+  },
+  {
+    "lemma": "plant-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a Viridiplantae, a plant in the broad sense (comprising land plant and green algae).",
+    "tags": "lifeform plant",
+    "sememe": "dayilu",
+    "etymology": "[eng, spa, por, fra, pcm, swe; ~deu, ~ita] "
+  },
+  {
+    "lemma": "per-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a woody tree (larger than a shrub).",
+    "tags": "lifeform plant tree",
+    "sememe": "tiliva",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "wot-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is water (in any physical state).",
+    "tags": "substance",
+    "sememe": "seliwa",
+    "etymology": "[eng] water"
+  },
+  {
+    "lemma": "awd-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a moment, a time interval, a period, a timespan.",
+    "tags": "time basic",
+    "sememe": "gegulu",
+    "etymology": "[hin] अवधि / avdhi"
+  },
+  {
+    "lemma": "cow-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] happens, is wholly contained in 🅲’s contextual timespan.",
+    "tags": "aspect",
+    "sememe": "guhaye",
+    "etymology": "[yue] 咗 / zo"
+  },
+  {
+    "lemma": "dang-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is ongoing, in the middle of taking place; it is a process a nonfinal stage of which is taking place (without implying that the process will actually complete).",
+    "tags": "aspect",
+    "sememe": "zuyufa",
+    "etymology": "[vie; ~ind] đang, ~sedang"
+  },
+  {
+    "lemma": "guw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "⸨Experiential aspect⸩",
+    "tags": "TAM",
+    "sememe": "",
+    "etymology": "[cmn] 过"
+  },
+  {
+    "lemma": "kayš-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] starts, begins to happen.",
+    "tags": "aspect change",
+    "sememe": "bigida",
+    "etymology": "[cmn] 开始 / kāishǐ"
+  },
+  {
+    "lemma": "stop-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] stops, ceases to happen (possibly without reaching completion).",
+    "tags": "aspect change",
+    "sememe": "mosegu",
+    "etymology": "[eng] stop"
+  },
+  {
+    "lemma": "het-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] completes, reaches completion, is a process whose inherent final stage, endpoint or telos happens, and thus finishes at that point.",
+    "tags": "aspect",
+    "sememe": "kiweza",
+    "etymology": "[vie] hết"
+  },
+  {
+    "lemma": "wil-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] will be the case.",
+    "tags": "TAM",
+    "sememe": "",
+    "etymology": "[eng] will"
+  },
+  {
+    "lemma": "bin-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] was the case.",
+    "tags": "TAM",
+    "sememe": "",
+    "etymology": "[tpi] bin"
+  },
+  {
+    "lemma": "bad-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] seems to be the case.",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[arb] "
+  },
+  {
+    "lemma": "bey-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "⸨Passive voice⸩",
+    "tags": "",
+    "sememe": "",
+    "etymology": "[cmn] 被"
+  },
+  {
+    "lemma": "bic-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] are exhaustively in relation [ACC] with each other; for all pairs from the former, the relation holds.",
+    "tags": "logic",
+    "sememe": "josuma",
+    "etymology": "[cmn] 彼此 / bǐcǐ"
+  },
+  {
+    "lemma": "cay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is at [ACC] (spatial overlap or adjacency).",
+    "tags": "space",
+    "sememe": "civetu",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "ded-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has died, is dead and no longer exist as a living being.",
+    "tags": "biology",
+    "sememe": "hutavu",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "dem-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] are at least two in number.",
+    "tags": "cardinality",
+    "sememe": "hanona",
+    "etymology": "[pcm] dem"
+  },
+  {
+    "lemma": "d-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] pertains to, is related to [ACC] (cognitive association).",
+    "tags": "cognition",
+    "sememe": "gocika",
+    "etymology": "[cmn, fra, spa…] de"
+  },
+  {
+    "lemma": "en-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is wholly within [ACC].",
+    "tags": "",
+    "sememe": "woquda",
+    "etymology": "[spa] "
+  },
+  {
+    "lemma": "es-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is you-know-what (something whose identity is clear from context to both me and you).",
+    "tags": "deixis demonstrative",
+    "sememe": "bigehi",
+    "etymology": "[spa] eso"
+  },
+  {
+    "lemma": "h-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is named after property [ACC].",
+    "tags": "basic",
+    "sememe": "gavuyu",
+    "etymology": "[mqy; ~ Alemanic German, Mopán Mayan] "
+  },
+  {
+    "lemma": "ij-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] and [ACC] are both the case.",
+    "tags": "logic conjunction",
+    "sememe": "talage",
+    "etymology": "[cmn] 以及 / yǐjí"
+  },
+  {
+    "lemma": "ked-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is the case contrarily to your probable expectation.",
+    "tags": "basic",
+    "sememe": "cozire",
+    "etymology": "[jpn] "
+  },
+  {
+    "lemma": "koy-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "some thing(s) has/have property [NOM] as well as property [ACC].",
+    "tags": "logic quantification binary_quantifier",
+    "sememe": "saruyo",
+    "etymology": "[hin] कोई / koī"
+  },
+  {
+    "lemma": "kul-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "every one thing has property [NOM] among what has property [ACC], if any.",
+    "tags": "logic quantification binary_quantifier",
+    "sememe": "wikupi",
+    "etymology": "[arb; ~ben] كُلّ / kull"
+  },
+  {
+    "lemma": "lah-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "it's [NOM] which is what has property [ACC]; [NOM] is the answer to the question of what has property [ACC], and I’m saying this either because the question was explicitly asked, or because I otherwise think it’s useful to point out.",
+    "tags": "",
+    "sememe": "qoqoza",
+    "etymology": "[ind] "
+  },
+  {
+    "lemma": "lew-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has been, has happened, the aftermath or result of which is currently happening.",
+    "tags": "aspect",
+    "sememe": "towili",
+    "etymology": "[tha] แล้ว / lɛ́ɛo"
+  },
+  {
+    "lemma": "mat-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] dies.",
+    "tags": "",
+    "sememe": "focevi",
+    "etymology": "[ind, arb] "
+  },
+  {
+    "lemma": "nah-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is false, isn't the case.",
+    "tags": "logic",
+    "sememe": "maruhe",
+    "etymology": "[hin] "
+  },
+  {
+    "lemma": "namb-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is a number.",
+    "tags": "mathematics numbers",
+    "sememe": "sakipe",
+    "etymology": "[eng] "
+  },
+  {
+    "lemma": "naw-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] happens now (from my perspective, during my now).",
+    "tags": "deixis time",
+    "sememe": "forini",
+    "etymology": "[eng] now"
+  },
+  {
+    "lemma": "tam-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is or are this, these, that or those, the thing(s) which I a pointing at or am otherwise singling out ostensibly.",
+    "tags": "deixis demonstrative",
+    "sememe": "dugaya",
+    "etymology": "[wba] tamaha"
+  },
+  {
+    "lemma": "nen-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "nothing has property [NOM] among what has property [ACC], if any.",
+    "tags": "logic quantification binary_quantifier",
+    "sememe": "guvoga",
+    "etymology": "[por] nenhum"
+  },
+  {
+    "lemma": "n-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has you-know-which property (whose identity is clear from context to both me and you).",
+    "tags": "deixis",
+    "sememe": "bebofi",
+    "etymology": "[cmn] "
+  },
+  {
+    "lemma": "pod-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is able to, has the ability to make [ACC] be the case.",
+    "tags": "",
+    "sememe": "luzeka",
+    "etymology": "[spa] "
+  },
+  {
+    "lemma": "sent-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] experiences quale [ACC].",
+    "tags": "perception",
+    "sememe": "siniwa",
+    "etymology": "[spa] sentir"
+  },
+  {
+    "lemma": "tay-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] has a size of [ACC], the distance between the two points on it which are farthest apart.",
+    "tags": "physical_property",
+    "sememe": "tuweno",
+    "etymology": "[fra] "
+  },
+  {
+    "lemma": "wad-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is [ACC] and co.; [NOM] is [ACC] together with associated things or people.",
+    "tags": "",
+    "sememe": "gezogi",
+    "etymology": "[#] wa + d-"
+  },
+  {
+    "lemma": "ŋ-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] are all that have property [ACC], nothing else has that property.",
+    "tags": "logic plural_logic",
+    "sememe": "hapawe",
+    "etymology": "[fuv] "
+  },
+  {
+    "lemma": "š-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] is similar to [ACC] (not necessarily visually).",
+    "tags": "basic",
+    "sememe": "nepuqa",
+    "etymology": "[cmn] 像"
+  },
+  {
+    "lemma": "ir-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] exists, is an enduring object with presence in the world at hand.",
+    "tags": "spacetime",
+    "sememe": "kejiwe",
+    "etymology": "[tam, jpn] "
+  }
+]
