@@ -854,10 +854,20 @@
     "discriminator": "",
     "supertype": "V",
     "features": "",
-    "eng_definition": "[NOM] helps [DAT] to have property [ACC].",
+    "eng_definition": "[NOM] helps [DAT] to make [ACC] be the case.",
     "tags": "action",
-    "sememe": "juhebi",
+    "sememe": "zagoki",
     "etymology": "[eng] help"
+  },
+  {
+    "lemma": "komand-",
+    "discriminator": "",
+    "supertype": "V",
+    "features": "",
+    "eng_definition": "[NOM] commands to [DAT] to make [ACC] be the case.",
+    "tags": "action communication illocution",
+    "sememe": "dozese",
+    "etymology": "[eng, spa, fra, ita, por; ~deu, fin…] "
   },
   {
     "lemma": "huš-",
@@ -2274,9 +2284,9 @@
     "discriminator": "",
     "supertype": "V",
     "features": "",
-    "eng_definition": "[NOM] happens now (from my perspective, during my now).",
+    "eng_definition": "[NOM] is the now, my now (a short duration time span of indeterminate boundaries during which I utter this very word).",
     "tags": "deixis time",
-    "sememe": "forini",
+    "sememe": "nibeyo",
     "etymology": "[eng] now"
   },
   {
